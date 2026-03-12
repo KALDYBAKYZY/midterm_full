@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1773242084222,
+    "productId": 1773238960077,
+    "userId": "1773224425326",
+    "productName": "Macbook Air",
+    "quantity": 1,
+    "price": 200000,
+    "totalPrice": 200000,
+    "purchaseDate": "2026-03-11T15:14:44.222Z"
+  },
+  {
+    "id": 1773249577908,
+    "productId": 1773238960077,
+    "userId": "1773249556760",
+    "productName": "Macbook Air",
+    "quantity": 1,
+    "price": 200000,
+    "totalPrice": 200000,
+    "purchaseDate": "2026-03-11T17:19:37.908Z"
+  },
+  {
+    "id": 1773251062182,
+    "productId": 1773251055817,
+    "userId": "1773224425326",
+    "productName": "Iphone 13 Pro",
+    "quantity": 4,
+    "price": 550000,
+    "totalPrice": 2200000,
+    "purchaseDate": "2026-03-11T17:44:22.182Z"
+  },
+  {
+    "id": 1773251691983,
+    "productId": 1773251055817,
+    "userId": "1773249556760",
+    "productName": "Iphone 13 Pro",
+    "quantity": 1,
+    "price": 550000,
+    "totalPrice": 550000,
+    "purchaseDate": "2026-03-11T17:54:51.983Z"
+  },
+  {
+    "id": 1773258585652,
+    "productId": 1773251055817,
+    "userId": "1773224425326",
+    "productName": "Iphone 13 Pro",
+    "quantity": 2,
+    "price": 550000,
+    "totalPrice": 1100000,
+    "purchaseDate": "2026-03-11T19:49:45.652Z"
+  },
+  {
+    "id": 1773258947745,
+    "productId": 1773251055817,
+    "userId": "1773249556760",
+    "productName": "Iphone 13 Pro",
+    "quantity": 2,
+    "price": 550000,
+    "totalPrice": 1100000,
+    "purchaseDate": "2026-03-11T19:55:47.745Z"
+  },
+  {
+    "id": 1773289975890,
+    "productId": 1773289965009,
+    "userId": "1773249556760",
+    "productName": "Airpods Max",
+    "quantity": 1,
+    "price": 110000,
+    "totalPrice": 110000,
+    "purchaseDate": "2026-03-12T04:32:55.890Z"
+  }
+]
